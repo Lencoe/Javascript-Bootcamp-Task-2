@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Results App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Results Checker</h1>
+
+        <label>Student Name</label>
+        <input type="text" id="studentName">
+
+        <label>Student Mark (0 - 100)</label>
+        <input type="number" id="studentMark">
+
+        <button id="submitBtn">Submit</button>
+
+        <div id="result"></div>
+
+        <h2>Grading Scale</h2>
+
+        <table>
+            <tr>
+                <th>Mark Range</th>
+                <th>Result</th>
+                <th>Grade</th>
+            </tr>
+
+            <tr>
+                <td>80 - 100</td>
+                <td>PASS</td>
+                <td>Distinction</td>
+            </tr>
+
+            <tr>
+                <td>65 - 79</td>
+                <td>PASS</td>
+                <td>Merit</td>
+            </tr>
+
+            <tr>
+                <td>50 - 64</td>
+                <td>PASS</td>
+                <td>Pass</td>
+            </tr>
+
+            <tr>
+                <td>0 - 49</td>
+                <td>FAIL</td>
+                <td>Fail</td>
+            </tr>
+        </table>
+
+        <h2>Submitted Students</h2>
+
+        <ul id="studentList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
